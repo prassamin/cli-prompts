@@ -9,7 +9,7 @@ const config = (options?: Partial<Options>) =>
     dts: true,
     bundle: true,
     splitting: true,
-    sourcemap: true,
+    sourcemap: false,
     clean: true,
     target: 'esnext',
     skipNodeModulesBundle: true,
