@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/PRASSamin/cli-prompts.git"
+    "url": "https://github.com/prassamin/cli-prompts"
   },
   "homepage": "https://github.com/PRASSamin/cli-prompts",
   "bugs": {
