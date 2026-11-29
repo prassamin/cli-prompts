@@ -1,6 +1,6 @@
 {
   "name": "@cli-prompts/multiline",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A production-ready multiline text prompt for Node.js CLIs. Flicker-free, smooth, and supports full cursor movement with rich ANSI rendering. Built to fill the gap the other great libraries never covered.",
   "author": {
     "name": "PRASSamin",
